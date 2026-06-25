@@ -1,0 +1,38 @@
+{
+  "allCanceled": [
+    {
+      "id": "ORD-1001",
+      "customer": "Alice",
+      "region": "North",
+      "status": "cancelled",
+      "items": [
+        { "name": "Mouse", "price": 25, "qty": 2 },
+        { "name": "Keyboard", "price": 75, "qty": 1 }
+      ]
+    },
+    {
+      "id": "ORD-1002",
+      "customer": "Sam",
+      "region": "South",
+      "status": "cancelled",
+      "items": [
+        { "name": "Monitor", "price": 250, "qty": 1 },
+        { "name": "RAM", "price": 200, "qty": 2 }
+      ]
+    },
+    {
+      "id": "ORD-1003",
+      "customer": "Riya",
+      "region": "South",
+      "status": "cancelled",
+      "items": [{ "name": "laptop", "price": 50, "qty": 1 }]
+    },
+    {
+      "id": "ORD-1004",
+      "customer": "Jay",
+      "region": "South",
+      "status": "cancelled",
+      "items": [{ "name": "laptop", "price": 50, "qty": 2 }]
+    }
+  ]
+}
